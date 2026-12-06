@@ -1,0 +1,136 @@
+﻿<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nordic Fade Barbershop | Baia Mare</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; }
+    body { background-color: #0f0f0f; color: #f5f5f5; line-height: 1.6; }
+    a { text-decoration: none; color: inherit; }
+
+    /* Bara de sus */
+    header {
+      display: flex; justify-content: space-between; align-items: center;
+      padding: 20px 8%; background: #141414; border-bottom: 1px solid #262626;
+      position: sticky; top: 0; z-index: 100;
+    }
+    .logo { font-size: 1.4rem; font-weight: 800; letter-spacing: 1px; color: #d4af37; }
+    .btn-header {
+      background: #d4af37; color: #0f0f0f; padding: 10px 20px;
+      border-radius: 6px; font-weight: 700; font-size: 0.9rem; transition: 0.2s;
+    }
+    .btn-header:hover { background: #e6c34a; }
+
+    /* Sectiunea principala (Hero) */
+    .hero {
+      text-align: center; padding: 100px 20px;
+      background: linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.85)),
+                  url('https://unsplash.com') center/cover;
+    }
+    .hero h1 { font-size: 2.8rem; margin-bottom: 15px; }
+    .hero p { font-size: 1.15rem; color: #cccccc; max-width: 600px; margin: 0 auto 30px; }
+    .btn-main {
+      display: inline-block; background: #d4af37; color: #0f0f0f;
+      padding: 15px 32px; border-radius: 8px; font-weight: 800; font-size: 1.05rem;
+    }
+
+    /* Sectiuni generale */
+    section { padding: 70px 8%; max-width: 1100px; margin: 0 auto; }
+    h2 { text-align: center; font-size: 2rem; margin-bottom: 40px; color: #d4af37; }
+
+    /* Lista de servicii si preturi */
+    .services { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+    .card {
+      background: #181818; padding: 25px; border-radius: 10px;
+      border: 1px solid #2a2a2a; display: flex; justify-content: space-between; align-items: center;
+    }
+    .card h3 { font-size: 1.1rem; margin-bottom: 5px; }
+    .card p { font-size: 0.9rem; color: #999; }
+    .price { font-size: 1.3rem; font-weight: 800; color: #d4af37; white-space: nowrap; margin-left: 15px; }
+
+    /* Program si Contact */
+    .info-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 30px; }
+    .info-box { background: #181818; padding: 30px; border-radius: 10px; border: 1px solid #2a2a2a; }
+    .info-box h3 { color: #d4af37; margin-bottom: 15px; }
+    .info-box p { margin-bottom: 10px; color: #ddd; }
+
+    footer { text-align: center; padding: 30px; background: #141414; color: #777; font-size: 0.9rem; border-top: 1px solid #262626; }
+
+    @media (max-width: 600px) {
+      .hero h1 { font-size: 2rem; }
+      header { padding: 15px 5%; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="logo">NORDIC FADE</div>
+    <a href="tel:0740000000" class="btn-header">Sună acum</a>
+  </header>
+
+  <div class="hero">
+    <h1>Tunsori moderne & Stil clasic în Baia Mare</h1>
+    <p>Atenție la fiecare detaliu, atmosferă relaxată și programări fără timp pierdut la coadă.</p>
+    <a href="tel:0740000000" class="btn-main">Programează-te: 0740 000 000</a>
+  </div>
+
+  <section id="servicii">
+    <h2>Servicii & Prețuri</h2>
+    <div class="services">
+      <div class="card">
+        <div>
+          <h3>Tuns Classic / Skin Fade</h3>
+          <p>Include spălat și aranjat (45 min)</p>
+        </div>
+        <div class="price">55 lei</div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>Tuns + Aranjat Barbă</h3>
+          <p>Contur brici & prosop cald (60 min)</p>
+        </div>
+        <div class="price">75 lei</div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>Aranjat Barbă</h3>
+          <p>Tuns, contur și ulei hidratant (30 min)</p>
+        </div>
+        <div class="price">35 lei</div>
+      </div>
+      <div class="card">
+        <div>
+          <h3>Tuns Elevi / Studenți</h3>
+          <p>Valabil de luni până joi (40 min)</p>
+        </div>
+        <div class="price">45 lei</div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Program & Locație</h2>
+    <div class="info-grid">
+      <div class="info-box">
+        <h3>Program de lucru</h3>
+        <p><strong>Luni – Vineri:</strong> 09:00 – 20:00</p>
+        <p><strong>Sâmbătă:</strong> 09:00 – 16:00</p>
+        <p><strong>Duminică:</strong> Închis</p>
+      </div>
+      <div class="info-box">
+        <h3>Unde ne găsești</h3>
+        <p><strong>Adresă:</strong> Bd. Unirii nr. 12, Baia Mare</p>
+        <p><strong>Telefon:</strong> 0740 000 000</p>
+        <p><strong>Instagram:</strong> @nordicfade.bm</p>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    &copy; 2026 Nordic Fade Barbershop. Toate drepturile rezervate.
+  </footer>
+
+</body>
+</html>
